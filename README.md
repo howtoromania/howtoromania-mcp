@@ -10,7 +10,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
 </p>
 
-Romanian public data for AI agents: companies (ANAF, ONRC), financials, court cases, KYB risk, validation of extracted company data, e-Factura and legislation in force. Remote MCP server + REST API. Pay per call, 100 free credits.
+Romanian public data for AI agents: companies (ANAF, ONRC), financials, court cases, KYB risk, validation of extracted company data, e-Factura and legislation in force. Remote MCP server + REST API. Pay per call, with free credits to start.
+
+[![howtoromania/howtoromania-mcp MCP server](https://glama.ai/mcp/servers/howtoromania/howtoromania-mcp/badges/card.svg)](https://glama.ai/mcp/servers/howtoromania/howtoromania-mcp)
 
 This repository holds the public docs, client configs and registry metadata. The server is hosted; there is nothing to install or run.
 
@@ -56,7 +58,7 @@ This repository holds the public docs, client configs and registry metadata. The
 | 5,000 credits | €20 | €0.0040 |
 | 30,000 credits | €100 | €0.0033 |
 
-Every new key gets **100 free credits**. Out of credits → HTTP 402 with checkout links. Balance: `GET /v1/me`.
+Every new key gets **free credits to start**. Out of credits → HTTP 402 with checkout links. Balance: `GET /v1/me`.
 
 ## Get a key
 
@@ -208,6 +210,7 @@ The extension connects to the hosted MCP endpoint `https://api.howtoromania.io/m
 - MCP Registry: `io.howtoromania/api` ([server.json](server.json))
 - Smithery: https://smithery.ai/servers/ipa-netot/howtoromania
 - Glama: https://glama.ai/mcp/connectors/io.howtoromania/api
+- Glama (server): https://glama.ai/mcp/servers/howtoromania/howtoromania-mcp
 
 ## Data sources
 

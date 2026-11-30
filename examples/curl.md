@@ -6,7 +6,7 @@ Base URL `https://api.howtoromania.io`, header `Authorization: Bearer <key>` (de
 K="Authorization: Bearer htr_demo"
 B=https://api.howtoromania.io
 
-# Free key (100 credits)
+# Free key (with free credits to start)
 curl -X POST $B/v1/keys -H "Content-Type: application/json" -d '{"email":"you@example.com"}'
 
 # Company

@@ -15,7 +15,7 @@ curl -X POST https://api.howtoromania.io/v1/keys \
   -d '{"email":"USER_EMAIL"}'
 ```
 
-The response is `{"apiKey":"htr_..."}`. It is shown only once; store it in the config below. Each key includes 100 free credits.
+The response is `{"apiKey":"htr_..."}`. It is shown only once; store it in the config below. Each key includes free credits to start.
 
 If the user does not want to register yet, use the public demo key `htr_demo` (limited daily calls per IP, selected tools only; get a free key for more).
 
